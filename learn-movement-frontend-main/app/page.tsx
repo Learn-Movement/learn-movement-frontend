@@ -41,7 +41,7 @@ export default function Home() {
   >([
     {
       type: "info",
-      message: "LEARNMOVEMENT - The fastest Developer on-ramp to the Movement Blockchain",
+      message: "LEARNMOVEMENT - The fastest Developer on-ramp to the Movement Blockchain. First compilation may delay due to cold starts.",
       timestamp: new Date(),
     },
   ])
@@ -238,7 +238,7 @@ export default function Home() {
       } else {
         setConsoleOutput((prev) => [
           ...prev,
-          { type: 'success', message: `Module deployed successfully!`, timestamp: new Date() },
+          { type: 'success', message: `Transaction Sent Successfully!`, timestamp: new Date() },
           { type: 'info', message: `Transaction hash: ${txHash}`, timestamp: new Date() },
           { type: 'info', message: `View on explorer: https://explorer.movementnetwork.xyz/txn/${txHash}?network=testnet`, timestamp: new Date() }
         ])
